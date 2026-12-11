@@ -1,5 +1,7 @@
 # The Robots Moved In: One-Line Joke Contest
 
+[![make.fun](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7) [![rank](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/benzplay/makefun-robots-moved-in/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7) [![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/benzplay/makefun-robots-moved-in/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7)
+
 - Bounty: https://make.fun/bounty/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7
 - Prize: $2, 3 paid places. Entry fee: $0, verified free
   (`entry_fee: null` in the requirements API, 12 Dec 2026).
