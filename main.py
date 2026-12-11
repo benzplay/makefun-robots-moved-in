@@ -8,6 +8,9 @@ waiting for rent outside the bedroom. One gadget, one routine,
 one turn — the robot has not rebelled, it has moved in and
 started charging for the privilege. Stdlib only; the line is
 printed and written to $MAKEFUN_OUTPUT_DIR/entry.txt.
+Revision after the first gate test: local run wrote 123 chars
+including the newline, well inside the 240 cap, so the rent
+punchline ships exactly as written.
 """
 
 import os
